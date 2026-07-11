@@ -7,7 +7,9 @@ It does not claim to prove who wrote a draft. Instead, it gives writers a
 practical review system for visible AI-likeness and prose-quality patterns:
 filler openings, lifeless verbs, decorative adjectives, formulaic contrast,
 condensed expert prose, mechanical rhythm, generic closers, and formatting that
-looks more organized than the thinking underneath it.
+looks more organized than the thinking underneath it. Its 20 pattern categories
+and reader-trust gate also catch generic portability, causal overreach,
+decorative metrics, vague ownership, and frictionless success stories.
 
 ## What It Does
 
@@ -34,6 +36,7 @@ and voice.
 ```text
 AI Prose-Pattern Detector/
   AGENTS.md
+  CLAUDE.md
   README.md
   detector-settings.md
   references/
@@ -88,6 +91,7 @@ All behavior settings live in `detector-settings.md`:
 - contrast phrase policy
 - output preferences
 - severity scale
+- reader-trust gate
 
 The rubric file defines the pattern library. The agent guide tells the agent
 when to load which files.

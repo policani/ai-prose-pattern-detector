@@ -214,8 +214,157 @@ Fix:
 - use plain words
 - name the object, action, and consequence
 
+## Category 11 - Structural Phrase Tells
+
+Sentence skeletons that recur in model output regardless of topic.
+
+Frequent forms:
+- trailing tricolon: "whether it's X, Y, or Z"
+- span opener: "From X to Y, ..."
+- "The short answer is... The long answer is..."
+- "Here's the thing:"
+- forced analogy: "Think of it like/as..."
+- "At its core, X is about Y"
+- rhetorical-question scaffolding: "So what does this mean? It means..."
+- em-dash aside pairs used several times per page as the default emphasis move
+
+Pattern:
+- the skeleton arrives before the thought
+- the same skeleton repeats across unrelated paragraphs
+
+Fix:
+- say the point without the scaffold
+- keep at most one deliberate instance per piece
+
+## Category 12 - Anaphora Runs
+
+Signals:
+- three or more consecutive sentences opening with the same word or frame
+  ("That is what X is for. That is what Y is for. That is what Z is for.")
+- "Some need X. Some need Y. Some need Z." chains past three items
+- parallel sentence skeletons repeated verbatim across a section
+  ("A asks whether... B asks whether... C asks whether...")
+
+Pattern:
+- deliberate anaphora is a strong device once per piece; repeated runs read
+  as template output
+
+Fix:
+- collapse the run into one sentence with a list
+- vary the verb or frame after the second instance
+- keep one intentional run if it carries the piece's signature rhythm
+
+## Category 13 - Abstract Escalation And Management-Speak
+
+Signals:
+- a concrete action is upgraded into an "operating model," "strategic
+  transformation," "governance architecture," or similar abstraction without
+  naming what changed
+- a sentence substitutes a capability label for the actual work
+- a bigger-sounding noun replaces a concrete artifact, decision, or result
+
+Fix:
+- name the action, decision, artifact, or observable change
+- retain the abstract term only when the next clause proves it
+
+## Category 14 - Causal Overreach
+
+Signals:
+- the prose implies that participation caused a business result without a
+  supported mechanism
+- "drove," "enabled," "ensured," "transformed," or "resulted in" does more
+  causal work than the evidence supports
+- a clean before-and-after story omits constraints, other actors, or uncertainty
+
+Fix:
+- distinguish direct action, contribution, control, and outcome
+- name the mechanism or use a narrower verb
+
+## Category 15 - Metric Laundering
+
+Signals:
+- an impressive number appears without explaining the candidate's action or
+  why the number matters
+- scale, exposure, or volume is presented as a performance result
+- the metric could be removed without changing the actual claim
+
+Fix:
+- connect the number to the decision, control, outcome, or consequence
+- remove a decorative metric rather than implying unsupported impact
+
+## Category 16 - Generic Portability
+
+Signals:
+- a sentence could be moved to another employer, industry, or candidate with
+  only a name swap
+- a claim is technically true but gives no distinctive context, constraint, or
+  judgment
+
+Fix:
+- add the smallest real detail that makes the claim specific
+- if no such detail exists, cut the claim instead of polishing it
+
+## Category 17 - Self-Labels And Invisible Claims
+
+Signals:
+- self-description substitutes for proof: "strategic leader," "trusted
+  partner," "thought leader," "results-driven," or similar labels
+- a claim asks the reader to infer competence from tone rather than evidence
+
+Fix:
+- replace the label with one observable action, decision, or consequence
+
+## Category 18 - Vague Referents And Passive Fog
+
+Signals:
+- "this," "that," "it," or "the work" has no clear antecedent
+- passive construction hides who decided, acted, or was accountable
+- a nominalization such as "alignment," "optimization," or "execution" hides
+  the actor and action
+
+Fix:
+- name the actor, action, object, and accountable decision where supported
+
+## Category 19 - Symmetry Saturation
+
+Signals:
+- repeated balanced triads, paired clauses, or equally weighted phrases make
+  every sentence sound manufactured
+- parallelism is carrying the energy because the underlying point is thin
+
+Fix:
+- keep the one strongest claim and vary the surrounding sentence shape
+
+## Category 20 - Frictionless Hero Narrative
+
+Signals:
+- every example moves smoothly from problem to solution to win
+- the prose makes the writer sound uniformly right, central, or successful
+- tradeoffs, limits, uncertainty, and other contributors disappear
+
+Fix:
+- restore the real constraint, decision boundary, or limited claim
+- do not invent friction; reduce the claim if the source does not show it
+
 ## Scoring
 
 Use the severity scale in `detector-settings.md`. The rubric identifies which
 patterns fired; the settings file controls how many flags become Low, Medium, or
 High risk.
+
+For audits, optionally score each category 0-3 (0 clean, 1 minor, 2 present
+across multiple paragraphs, 3 structural habit) and report a composite out of
+60. Composite bands: 0-8 reads human; 9-20 targeted edits; 21-40 structural
+rewrite; 41+ full rewrite.
+
+## Reader-Trust Gate
+
+Run this pass even when the category score is low. For each central claim, ask:
+- Could this sentence be transplanted to another person or company unchanged?
+- Does the verb claim more causality, ownership, or outcome than the proof?
+- Does each number carry a decision, consequence, or control rather than scale?
+- Can the reader identify the actor, action, context, constraint, and result?
+- Does the prose sound frictionless because it omits the limit of the claim?
+
+Any "yes" requires a targeted revision before external use. The gate is about
+reader trust, not proving authorship.

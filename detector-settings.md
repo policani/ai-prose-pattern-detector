@@ -58,6 +58,9 @@ Treat these as high-priority detector signals:
 - uniform sentence rhythm across a paragraph
 - generic closers that restate the obvious
 - formatting symmetry that makes a draft feel machine-shaped
+- claims that could be transplanted to another person or company unchanged
+- causal language or metrics that outrun their stated mechanism and proof
+- frictionless success narratives that hide constraints, tradeoffs, or limits
 
 ## Condensed Prose Thresholds
 

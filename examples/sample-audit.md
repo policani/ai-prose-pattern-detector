@@ -1,18 +1,11 @@
 # Sample Audit Output
 
-Overall risk: High
+## Priority Copy Problem
 
-Flag count: 7
+The opening tries to make the process sound important with abstractions and a
+long capability list. It never says what a leader can actually do with it.
 
-Categories fired:
-- Formulaic contrast
-- Condensed expert prose
-- Lifeless verbs and decorative adjectives
-- Empty generalization
-- Redundancy and over-explanation
-- Lexical tells
-
-## Findings
+## Changes That Matter Most
 
 1. Formulaic contrast
 

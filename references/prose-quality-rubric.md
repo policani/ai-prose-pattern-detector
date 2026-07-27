@@ -6,8 +6,9 @@ authorship.
 
 ## Quick Scan
 
-Use these questions to identify meaningful flags. Apply the risk threshold and
-severity scale from `detector-settings.md`.
+Use these questions to identify meaningful copy problems. Do not score them;
+find the few changes most likely to make the writing sound more thoughtful,
+specific, and human.
 
 1. Does it open with filler before naming the real point?
 2. Does it rely on vague verbs such as utilize, leverage, enable, optimize, or
@@ -346,20 +347,17 @@ Fix:
 - restore the real constraint, decision boundary, or limited claim
 - do not invent friction; reduce the claim if the source does not show it
 
-## Scoring
+## Prioritization
 
-Use the severity scale in `detector-settings.md`. The rubric identifies which
-patterns fired; the settings file controls how many flags become Low, Medium, or
-High risk.
-
-For audits, optionally score each category 0-3 (0 clean, 1 minor, 2 present
-across multiple paragraphs, 3 structural habit) and report a composite out of
-60. Composite bands: 0-8 reads human; 9-20 targeted edits; 21-40 structural
-rewrite; 41+ full rewrite.
+Do not assign a score, risk band, flag count, or pass/fail result. In a review,
+identify the pattern that most weakens the draft's voice or usefulness, quote a
+representative excerpt, and give the smallest meaningful rewrite. Group repeated
+examples of the same pattern instead of turning a revision conversation into an
+inventory.
 
 ## Reader-Trust Gate
 
-Run this pass even when the category score is low. For each central claim, ask:
+Run this pass even when few surface patterns appear. For each central claim, ask:
 - Could this sentence be transplanted to another person or company unchanged?
 - Does the verb claim more causality, ownership, or outcome than the proof?
 - Does each number carry a decision, consequence, or control rather than scale?
@@ -368,3 +366,107 @@ Run this pass even when the category score is low. For each central claim, ask:
 
 Any "yes" requires a targeted revision before external use. The gate is about
 reader trust, not proving authorship.
+
+## Contextual Anti-Slop Review
+
+Use this pass when the request is about slop, publishing readiness, reader
+attention, or trust. It supplements the prose-pattern categories; it does not
+replace them with an AI-authorship test.
+
+Keep the following dimensions separate. Report only what the supplied text and
+context support.
+
+### 1. Copy Problems
+
+Use the existing categories. This asks whether the language
+looks statistically average, generic, over-processed, or mechanically shaped.
+It cannot establish who wrote the piece, how it was made, or how much care it
+received.
+
+### 2. Reader-Trust Problems
+
+Ask:
+
+- Does the reader know the writer's central claim and why it matters here?
+- Can the reader distinguish observation, sourced fact, interpretation, and
+  recommendation?
+- Is the actor and accountable decision visible where the claim requires it?
+- Are meaningful limits, uncertainty, dependencies, or tradeoffs omitted?
+- Does the text consume attention without giving a specific insight, decision,
+  evidence, or useful question in return?
+
+Report exact passages and a concrete correction. Do not assume this problem means
+the author used AI.
+
+### 3. Contribution Signals
+
+This is a positive, non-verdict pass. Look for evidence that the piece gives the
+reader something beyond an easily generated central answer:
+
+- a specific perspective rooted in experience, sources, or a defined context
+- a useful distinction that changes how the reader sees a decision or problem
+- a stated tradeoff, constraint, or counterargument
+- an original synthesis of identified inputs
+- a question that productively opens further thought or conversation
+
+Do not call a piece original, true, or high quality merely because one signal is
+present. If no signal is visible, say that the supplied text does not yet show a
+clear contribution and name the smallest missing element.
+
+### 4. Default-Model Framing
+
+Flag only when a familiar, generic idea appears to be inserted without serving
+the piece's actual claim. Examples include an AI topic that automatically turns
+into an ethics-and-governance list, or a business topic that defaults to a
+transformation-and-alignment conclusion.
+
+Ask: "Would removing this standard framing make the thesis less clear?" If not,
+recommend removing it or replacing it with a context-specific claim. Do not
+interpret familiar framing as proof of AI generation.
+
+### 5. Expectation And Disclosure
+
+Use only if the user provides the communication setting and the AI role. The
+question is not "Was AI used?" It is "Would this use materially change what the
+reader reasonably thinks this exchange represents?"
+
+Higher-expectation settings can include personal correspondence, direct
+messages, comments presented as an individual's immediate response, testimonials,
+or professional expertise offered as first-hand work. A public article whose
+writer directed, checked, and stands behind the argument may call for a brief
+process note rather than a warning. Routine grammar and style assistance does
+not automatically require disclosure.
+
+When disclosure is warranted, recommend a factual, proportionate statement of
+the role AI played. Never require an unsupported claim of wholly human or wholly
+AI authorship.
+
+## Process-Evidence Review
+
+Run this optional pass when a writer wants to show how a piece was developed.
+Accept an initial note or voice transcript, sources, early drafts, revision
+history, a thesis, intended reader, and a description of AI's role. Report:
+
+- materials supplied
+- decisions or judgment visible in those materials
+- evidence gaps and unsupported claims
+- whether a contextual disclosure would help readers understand the process
+
+This review organizes evidence; it does not verify provenance. A large number of
+drafts, typed words, or detector results is not proof that a piece is thoughtful
+or human-written.
+
+## Unfinished-Thinking Triage
+
+When a writer says the idea is exploratory, do not assess it as finished public
+prose. Help the writer turn an unresolved draft into a stronger thesis by asking
+only the questions that matter:
+
+1. What claim are you testing?
+2. What two or more interpretations are still in tension?
+3. What experience, source, or observation anchors the claim?
+4. Who needs to act or think differently if the claim is right?
+5. What evidence or argument would change your mind?
+
+Move to a Reader-Trust Review only after the writer identifies the intended
+audience and a publishable claim.

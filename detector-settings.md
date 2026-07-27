@@ -5,20 +5,65 @@ behavior here, not inside `AGENTS.md` or the rubric.
 
 ## Product Stance
 
-AI Prose-Pattern Detector reviews prose patterns associated with AI-likeness. It
-does not decide whether a person or model wrote the text. Its job is to help a
-capable writer keep judgment, specificity, and voice while removing generic
-AI-shaped habits.
+AI Prose-Pattern Detector improves copy. It reviews prose patterns associated
+with AI-likeness as a diagnostic, then keeps that question separate from reader
+trust, process care, and the piece's contribution. It does not decide whether a
+person or model wrote the text, or whether AI use was responsible. Its job is to
+help a capable writer keep judgment, specificity, and voice while removing
+generic AI-shaped habits.
+
+Slop is not synonymous with AI use. A carefully directed AI-assisted draft can
+show clear intent and value; a human-written draft can still be generic,
+misleading, or attention-wasting. Never collapse those cases into one label.
 
 ## Default Behavior
 
-- Default mode: Flag Check
+- Default mode: Copy Check
 - Default audience: professional generalist
 - Default rewrite strength: medium
-- Default risk threshold: 3 or more meaningful flags means the text should be
-  revised before external use.
 - Default tone goal: clear, grounded, specific, and human without becoming
   casual filler.
+- Default deliverable: a usable copy improvement, not a detection verdict.
+- Default output: no risk bands, flag counts, composites, or pass/fail result.
+- Default evidence posture: disclose missing context; do not infer intent,
+  authorship, originality, or AI use from the final text.
+
+## Review Dimensions
+
+Use only the dimensions that the request and supplied material support. Report
+them as observations and revision priorities; never calculate an aggregate
+authorship, authenticity, or "slop" label.
+
+### Copy Problems
+
+Visible wording and structure that read generic, over-processed, or AI-shaped.
+Use the pattern categories to diagnose and fix the copy; do not grade it.
+
+### Reader-Trust Problems
+
+Whether a reader can identify the claim, actor, action, context, evidence,
+ownership, limitation, and consequence. Use the Reader-Trust Gate in the
+rubric. This can be reviewed from text alone.
+
+### Process Evidence
+
+Optional materials that show how the work developed: initial notes, a voice
+transcript, sources, earlier drafts, revision choices, a thesis, intended reader,
+and the stated AI role. Summarize supplied evidence and gaps. Do not verify
+authenticity or treat length of process as proof of quality.
+
+### Contribution Signals
+
+Optional review of whether the piece offers a concrete perspective, useful
+distinction, grounded evidence, real tradeoff, or productive question. These are
+signals of potential reader value, not a novelty, truth, or originality verdict.
+
+### Expectation And Disclosure
+
+Assess only when the publishing context and AI role are known. Ask whether that
+role would reasonably change reader expectations. Recommend a short explanation
+when it would; do not require disclosure for routine spelling, grammar, or style
+edits by default.
 
 ## Rewrite Strength
 
@@ -61,6 +106,25 @@ Treat these as high-priority detector signals:
 - claims that could be transplanted to another person or company unchanged
 - causal language or metrics that outrun their stated mechanism and proof
 - frictionless success narratives that hide constraints, tradeoffs, or limits
+- default-model framing that introduces predictable, generic ideas unrelated to
+  the writer's actual thesis
+- an ungrounded implication that AI-shaped wording proves careless process or
+  AI authorship
+
+## Context Prompts
+
+Ask only for the smallest missing detail needed for the requested review:
+
+- What is the central claim and intended reader?
+- Is this a private draft, public article, comment, direct message, or another
+  high-expectation exchange?
+- What did AI do, if anything: research, ideation, structure, drafting,
+  editing, or nothing?
+- What evidence, source, experience, or decision supports the central claim?
+- Is the idea settled, or are you still using the draft to think it through?
+
+If the user cannot or does not provide context, assess the text-only dimensions
+and label the other dimensions as not established.
 
 ## Condensed Prose Thresholds
 
@@ -96,7 +160,7 @@ Preferred fixes:
 
 ## Output Preferences
 
-Flag Check:
+Copy Check:
 - concise bullets
 - exact excerpts
 - one priority fix
@@ -114,17 +178,25 @@ Produce:
 - final prose only
 - no rule narration unless requested
 
-## Severity Scale
+Reader-Trust Review:
+- separate applicable dimensions with no score or pass/fail label
+- quote exact excerpts for text-based findings
+- report "not established from supplied material" rather than guessing
+- finish with one priority action that protects reader attention or trust
 
-Low:
-- 0-2 minor flags
-- the text has a clear point and human judgment
+Process-Evidence Review:
+- list evidence supplied, visible judgment, gaps, and disclosure suggestion
+- distinguish a writer's statement from evidence in the supplied materials
+- never certify human authorship or responsible AI use
 
-Medium:
-- 3-5 flags or one repeated pattern
-- the text is usable but should be revised
+Thinking Review:
+- do not treat an expressly unfinished idea as publishable copy
+- ask up to five focused questions that help the writer reach a thesis
 
-High:
-- 6 or more flags, heavy generic phrasing, or dense compression that obscures
-  meaning
-- revise before external use
+## Prioritization Without Scoring
+
+Do not rank a draft with a number, band, flag count, or pass/fail label. Name the
+one issue that most prevents the text from sounding like a thoughtful person
+making a useful point. Then give the smallest rewrite or research action most
+likely to resolve it. Group repeated instances rather than making the writer
+count them.

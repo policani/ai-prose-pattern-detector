@@ -284,8 +284,8 @@ Fix:
 ## Category 15 - Metric Laundering
 
 Signals:
-- an impressive number appears without explaining the candidate's action or
-  why the number matters
+- an impressive number appears without explaining the writer's, subject's, or
+  organization's action, decision, or why the number matters
 - scale, exposure, or volume is presented as a performance result
 - the metric could be removed without changing the actual claim
 
@@ -296,8 +296,8 @@ Fix:
 ## Category 16 - Generic Portability
 
 Signals:
-- a sentence could be moved to another employer, industry, or candidate with
-  only a name swap
+- a sentence could be moved to another organization, industry, subject, or
+  writing context with only a name swap
 - a claim is technically true but gives no distinctive context, constraint, or
   judgment
 
@@ -309,7 +309,8 @@ Fix:
 
 Signals:
 - self-description substitutes for proof: "strategic leader," "trusted
-  partner," "thought leader," "results-driven," or similar labels
+  partner," "thought leader," "results-driven," "mature organization," or
+  "leading program" without evidence
 - a claim asks the reader to infer competence from tone rather than evidence
 
 Fix:

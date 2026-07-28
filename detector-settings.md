@@ -91,7 +91,23 @@ Preserve these unless the user explicitly asks to change them:
 - deliberate terminology that belongs to the user's field
 - claims that would require fact-checking before changing
 
+When a wording fix would require changing protected content, report the conflict
+and stop. Do not resolve it. The fix and the defect look identical mid-edit: the
+clearest case is cutting the clause that explains a number to shorten a sentence,
+which turns a supported claim into metric laundering.
+
+If the user supplies a context pack naming further protected elements, treat
+those the same way. Re-check any constraint the pack states after a wording
+change; passing before the pass does not mean passing after it.
+
 ## Priority Signals
+
+Rank a specificity-floor failure above every signal in this list. A paragraph
+carrying no proper noun, no number with its mechanism, no bounded event, no
+named limit, and no decision is filler, and correcting its wording will not
+help. Three or more balanced triads across a few short paragraphs ranks next,
+because it is the residue that survives a full vocabulary rewrite. Both are in
+the rubric's Substance Pass and category 19.
 
 Treat these as high-priority detector signals:
 
@@ -177,6 +193,18 @@ Rewrite:
 Produce:
 - final prose only
 - no rule narration unless requested
+- set the claim, the evidence and its limits, the reader's takeaway, and the
+  falsifier before drafting, not after
+
+Copy Edit:
+- mechanics only: grammar, agreement, tense, punctuation, dash and quote style,
+  serial commas, hyphenation, citation and footnote formatting, figure
+  consistency between body and notes, name and capitalization consistency, and
+  link integrity
+- leak scan for internal file paths, workspace names, tool names, prompt or
+  agent references, and internal jargon in reader-facing text
+- do not change voice or structure; report those separately as Copy Check
+  findings
 
 Reader-Trust Review:
 - separate applicable dimensions with no score or pass/fail label

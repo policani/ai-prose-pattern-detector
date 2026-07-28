@@ -4,6 +4,13 @@ Use this rubric to identify visible prose patterns that make writing sound
 machine-shaped, over-processed, or generic. Patterns are signals, not proof of
 authorship.
 
+Detect the move, not the token. Every phrase list below is illustrative and goes
+stale as soon as a draft writes around it. A banned construction reworded is the
+same failure: "not X, it is Y" reappearing as "the real question isn't X, it's
+Y" is one move in two costumes. Judge the construction. When a move shows up
+under wording not listed here, treat it as in scope and record the variant so
+the list can grow.
+
 ## Quick Scan
 
 Use these questions to identify meaningful copy problems. Do not score them;
@@ -24,6 +31,64 @@ specific, and human.
 9. Does it use familiar AI collocations such as actionable insights, meaningful
    outcomes, deep dive, unlock, or game-changer?
 10. Does it end with a generic closer that could fit almost any topic?
+
+## Substance Pass
+
+Run this before the categories. The categories remove residue from a draft that
+already has something to say. They cannot put substance into one that does not.
+Prose can clear all twenty categories and still be clean, neutral, and
+forgettable, which is the most common failure this rubric used to miss.
+
+Report a substance failure before a wording failure. A piece with no claim does
+not need a line edit.
+
+### Specificity floor
+
+Every unit must carry at least one of:
+
+- a proper noun that matters to the claim
+- a number with the mechanism that produced it, in the same sentence
+- a bounded event: what happened, when, under what constraint
+- a named tradeoff, limit, or thing that did not work
+- a decision, and who made it
+
+The unit is the paragraph in continuous prose, and the individual entry in list
+forms: one bullet, one capability line, one list item carrying a claim.
+
+A unit with none of these is filler no matter how clean the wording. Correct it
+by adding the smallest real detail the writer has. Never invent the detail; when
+the writer's material cannot supply one, say so and let them decide whether to
+cut the unit or go find the evidence.
+
+Expect dense expert prose to pass almost everywhere. That is correct behavior,
+not a skipped check. This floor exists to catch the empty paragraph, not to
+manufacture findings against good ones.
+
+### Argument spine
+
+Ask of the whole piece, not its sentences:
+
+1. What is the claim, in one sentence?
+2. What would make it wrong? A claim nothing could falsify is not a claim.
+3. Does each section depend on the one before it, or is this a lateral list of
+   unconnected true statements? Lateral lists are the most common shape of
+   competent slop, and no sentence-level check catches them.
+4. Is the opening premise justified in the piece, or only asserted?
+5. What can the reader do, check, or repeat to someone else afterward?
+
+Question 3 does not apply to reference documents, catalogs, or resumes, where a
+parallel list is the correct structure. Apply it to anything making an argument.
+
+### Produce order
+
+When writing new prose rather than reviewing it, set the constraints before
+drafting: the claim in one sentence, the evidence on hand and its limits, what
+the reader should be able to do differently, and what would make the claim
+wrong. Draft against those, then run the specificity floor and the categories as
+a second pass.
+
+Drafting first and subtracting tells afterward produces polished slop. The
+categories cannot add specificity that was never in the draft.
 
 ## Category 1 - Filler Openings And Autopilot Transitions
 
@@ -131,21 +196,50 @@ Fix:
 
 ## Category 6 - Synthetic Rhythm
 
+Cadence uniformity is the tell that survives every vocabulary fix. Word lists do
+nothing against it. Treat this category as a rewrite procedure, and use the test
+that matches the form. Applying the wrong one damages the document.
+
+Pattern:
+- the draft sounds polished but airless
+- nothing feels discovered, chosen, or emphasized
+
+### Continuous prose
+
 Signals:
 - sentences cluster around the same length
 - every paragraph has the same number of sentences
 - lists have perfect parallel structure even when the ideas do not need it
 - the tone never shifts
 
-Pattern:
-- the draft sounds polished but airless
-- nothing feels discovered, chosen, or emphasized
+Fix:
+- count words per sentence; if most land in a 15 to 25 word band, the passage is
+  metronomic regardless of vocabulary
+- put one sentence under eight words next to one over thirty
+- vary sentence openings; three consecutive subject-verb-object openings is a
+  pattern, so fix the third
+- let one paragraph be a single sentence where the point earns emphasis
+- shift register once: a dry aside, a blunt verdict, a concession
+- break parallelism in lists where the ideas are not actually parallel
+
+### List forms: bullets, capability lines, resumes
+
+Do not apply the word-count test. Bullets legitimately cluster in length, and
+forcing variance costs scannability and machine parsing for nothing.
+
+Signals:
+- the same opening verb repeats across a section
+- every entry runs action, then figure, then outcome clause in that order
+- one entry breaks a run of action openings with a noun phrase
 
 Fix:
-- vary sentence length
-- let one sentence be blunt
-- combine or split paragraphs based on meaning
-- remove unnecessary parallelism
+- list the opening verb of every entry; repeated verbs in one section are the
+  defect
+- vary the shape, not the length: some entries lead with the decision, some with
+  the constraint, some with the result
+- treat the odd noun-phrase opening as a warning rather than as variety. It
+  usually means the actor disappeared into an abstraction. Check it against
+  categories 13 and 18 before keeping it.
 
 ## Category 7 - Redundancy And Over-Explanation
 
@@ -323,6 +417,8 @@ Signals:
 - passive construction hides who decided, acted, or was accountable
 - a nominalization such as "alignment," "optimization," or "execution" hides
   the actor and action
+- in list forms, an entry whose opening drops the actor entirely while its
+  neighbors name one
 
 Fix:
 - name the actor, action, object, and accountable decision where supported
@@ -334,8 +430,14 @@ Signals:
   every sentence sound manufactured
 - parallelism is carrying the energy because the underlying point is thin
 
+Count the triads. Three or more across a few short paragraphs is the signature,
+and it is one of the few tells that survives a full vocabulary rewrite. Short
+professional bios and profile copy are where it concentrates, because the form
+rewards balanced phrasing and the writer has little room for evidence.
+
 Fix:
 - keep the one strongest claim and vary the surrounding sentence shape
+- convert one triad into a single specific example
 
 ## Category 20 - Frictionless Hero Narrative
 
@@ -471,3 +573,14 @@ only the questions that matter:
 
 Move to a Reader-Trust Review only after the writer identifies the intended
 audience and a publishable claim.
+
+## Version
+
+Canonical source for this pattern library. Twenty categories plus the Substance
+Pass, last revised 2026-07-28. Derived copies should record the date they synced
+from this file and note any deliberate adaptation, so a divergence can be read
+as a choice rather than as drift.
+
+Revision 2026-07-28 added the Substance Pass, split category 6 by surface form,
+added triad counting to category 19, added the dropped-actor case to category
+18, and replaced token matching with move matching throughout.

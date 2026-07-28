@@ -12,17 +12,37 @@ looks more organized than the thinking underneath it. Its 20 pattern categories
 and reader-trust gate also catch generic portability, causal overreach,
 decorative metrics, vague ownership, and frictionless success stories.
 
+A substance check runs before any of that. Prose can clear all twenty categories
+and still be clean, neutral, and forgettable, and no amount of line editing will
+save it. The specificity floor asks whether each paragraph or list entry carries
+a proper noun, a number with the mechanism that produced it, a bounded event, a
+named limit, or a decision with an actor. A unit carrying none of those is
+filler, and smoothing its wording makes it worse. The argument spine asks whether
+the piece has a claim, whether anything could falsify it, and whether its
+sections build on each other or merely sit side by side. When the writer's
+material cannot supply the missing detail, the correct output is an evidence
+request or a recommendation to cut, never a better sentence.
+
 Pattern detection is the diagnostic, not the final purpose. The toolkit separates
 those visible patterns from three related but distinct
 questions: whether the reader can trust the claim, whether the creator can show
 their process and judgment, and whether the piece contributes a useful
 perspective. It does not prove AI authorship or grade the morality of AI use.
+It never scores prose: no category totals, risk bands, or pass/fail counts.
 
 ## What It Does
 
+- Runs a specificity and argument check before any wording review, so an empty
+  draft gets an evidence request instead of a polish pass.
 - Runs quick copy checks on pasted prose.
 - Produces detailed audits with exact excerpts and rewrite suggestions.
 - Rewrites text while preserving the user's facts, claims, and domain detail.
+- Runs a mechanics-only copy edit, including a leak scan for internal file
+  paths, tool names, and agent references left in reader-facing text.
+- Matches moves rather than tokens, so a banned construction reworded is still
+  caught.
+- Tests rhythm against the surface form: word-count variance for continuous
+  prose, skeleton variety for bullets and capability lines.
 - Helps agents produce prose that sounds clear, specific, and human without
   becoming casual or vague.
 - Centralizes customization in one settings file.
@@ -50,6 +70,8 @@ AI Prose-Pattern Detector/
   AGENTS.md
   CLAUDE.md
   README.md
+  LICENSE.md
+  PRODUCT_IMPROVEMENT_PLAN.md
   detector-settings.md
   references/
     prose-quality-rubric.md
@@ -59,8 +81,18 @@ AI Prose-Pattern Detector/
     sample-rewrite.md
     sample-reader-trust-review.md
     sample-process-evidence-review.md
+    sample-near-miss.md
+    sample-false-positive.md
+    worked-corrections.md
   anti-slop-operating-model-transfer.md
 ```
+
+`AGENTS.md` and `CLAUDE.md` are identical by design so the package works in
+Codex-style and Claude-style workspaces without a rename. Edit both together.
+
+`references/prose-quality-rubric.md` is the canonical pattern library. A copy
+living in another module should record the date it synced and note any
+deliberate adaptation, so divergence reads as a choice rather than as drift.
 
 ## Quick Start
 
@@ -74,6 +106,7 @@ workspace.
    - `/prose-pattern`
    - `copy check` (also accepts `flag check`)
     - `audit this`
+    - `copy edit` (also accepts `proofread`)
     - `rewrite using the detector`
     - `produce this in a natural voice`
     - `reader trust review`
@@ -81,7 +114,11 @@ workspace.
     - `is this ready to publish?`
 
 Examples are optional. They show the intended output style but are not required
-for normal use.
+for normal use. Two of them are calibration cases worth reading before you trust
+a review: `sample-near-miss.md` is prose that passes every pattern category and
+still says nothing, and `sample-false-positive.md` is strong expert prose the
+detector should leave alone. `worked-corrections.md` gives one before/after pair
+per category when a description alone will not identify the move.
 
 ## Modes
 
@@ -92,12 +129,25 @@ diagnostic, not an authorship finding or score.
 
 Audit:
 Orders the most consequential copy problems first and gives suggested rewrites.
+A substance failure outranks every wording failure, because a piece with no
+claim does not need a line edit.
+
+Copy Edit:
+Mechanics only: grammar, agreement, tense, punctuation, dash and quote style,
+hyphenation, citation formatting, figure consistency between body and notes,
+name capitalization, and link integrity. It also scans for internal file paths,
+workspace and tool names, and agent references left in reader-facing text. It
+does not change voice or structure; those come back as Copy Check findings.
 
 Rewrite:
-Returns revised prose first, preserving meaning and factual claims.
+Returns revised prose first, preserving meaning and factual claims. When a
+wording fix would require changing protected content, it reports the conflict
+and stops rather than resolving it.
 
 Produce:
-Uses the rubric silently while drafting new prose.
+Sets the claim, the evidence and its limits, the reader's takeaway, and the
+falsifier before drafting, then uses the rubric silently. Drafting first and
+subtracting tells afterward produces polished slop.
 
 Reader-Trust Review:
 Separates applicable findings into copy problems, reader-trust problems,
@@ -164,8 +214,10 @@ and portable rules for adapting the model to another module.
 
 Repository description:
 
-> Agent-readable copy-improvement toolkit for finding AI-shaped writing patterns
-> and rewriting drafts into clearer, more specific human prose.
+> Agent-readable copy-improvement toolkit. It checks whether a draft says
+> anything before it checks how the draft sounds, then corrects AI-shaped and
+> generic prose into clearer, more specific writing. No scores, no authorship
+> verdicts.
 
 ## License
 

@@ -35,14 +35,33 @@ only in the explanation of why a specific rewrite will help.
 5. Added reader-trust and process-evidence examples.
 6. Added `anti-slop-operating-model-transfer.md` to record portable changes.
 
+## Delivered In The July 28 2026 Upgrade
+
+1. Added the Substance Pass ahead of the pattern categories: specificity floor,
+   argument spine, and produce order. Text can clear all twenty categories and
+   still be empty, and the categories cannot add substance that was never in the
+   draft.
+2. Split category 6 by surface form. The word-count variance test applies to
+   continuous prose only; list forms are tested for skeleton variety, because
+   forcing length variance into bullets costs scannability and machine parsing.
+3. Replaced token matching with move matching throughout. Phrase lists are
+   illustrative and go stale as soon as a draft writes around them.
+4. Added triad counting to category 19 and the dropped-actor case to category 18.
+5. Added Copy Edit mode with a mechanics checklist and leak scan.
+6. Added `examples/sample-near-miss.md` and `examples/sample-false-positive.md`,
+   closing backlog item 3.
+7. Ranked a specificity-floor failure above every other detector signal.
+
 ## Capability backlog
 
 1. Add before/after samples for professional writing, portfolio copy, resumes,
    and client-facing drafts.
 2. Add a short prompt starter for each new mode.
-3. Test the modes against strong human business prose, weak human prose, and
-   careful AI-assisted prose to ensure that each output produces an actionable
-   improvement rather than a label.
+3. Test the modes against weak human prose and careful AI-assisted prose. The
+   strong-human-prose case is now covered by `examples/sample-false-positive.md`
+   and the clean-but-empty case by `examples/sample-near-miss.md`; the remaining
+   gap is a draft with real substance and heavy residue, where the correct
+   output is a wording fix rather than an evidence request.
 
 ## Acceptance criteria
 
